@@ -1,0 +1,12 @@
+{
+    "input_type": "video",
+    "temporal_features": {
+        "frames_processed": 30,
+        "face_size_variance": 3479329.61,
+        "motion_variance": 2.867585,
+        "lip_movement_variance": 1307.360969,
+        "avg_face_size": 159605.7,
+        "avg_motion": 3.4,
+        "avg_lip_movement": 89.32
+    }
+}

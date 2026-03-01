@@ -1,0 +1,25 @@
+{
+    "input_type": "image",
+    "landmark_features": {
+        "image_width": 465,
+        "image_height": 612,
+        "face_x": 207,
+        "face_y": 136,
+        "face_width": 54,
+        "face_height": 54,
+        "face_area": 2916,
+        "eye_distance": 27.0,
+        "eye_distance_estimated": true,
+        "eye1_x": 13,
+        "eye1_y": 13,
+        "eye2_x": 40,
+        "eye2_y": 13,
+        "eye1_width": 8.0,
+        "eye1_height": 4.0,
+        "eye2_width": 8.0,
+        "eye2_height": 4.0,
+        "lip_width": 18.9,
+        "lip_height": 4.32,
+        "mouth_estimated": true
+    }
+}

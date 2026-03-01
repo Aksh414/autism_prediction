@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+autism_env311/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large files
+*.mp4
+*.dll
+*.pyd
+
+# Dataset
+data/
+videos/
